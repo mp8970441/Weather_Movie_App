@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather & Movie App</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<h1>⛅ Weather & 🎬 Movie App</h1>
+
+<div class="tabs">
+  <button class="tab active" onclick="showTab('weather',event)">⛅ Weather</button>
+  <button class="tab" onclick="showTab('movie',event)">🎬 Movies</button>
+</div>
+
+<!-- Weather -->
+<div id="weather" class="panel active">
+  <p>Enter your <strong>OpenWeatherMap API key</strong> and city name:</p>
+
+  <input id="w-key" placeholder=" Your API Key" type="password">
+
+  <div class="search-row">
+    <input id="w-city" placeholder="City name">
+    <button class="search" onclick="getWeather()">Search</button>
+  </div>
+
+  <div class="error" id="w-error"></div>
+  <div id="w-result"></div>
+</div>
+
+<!-- Movie -->
+<div id="movie" class="panel">
+  <p>Enter your <strong>OMDb API key</strong> and movie title:</p>
+
+  <input id="m-key" placeholder=" Your API Key" type="password">
+
+  <div class="search-row">
+    <input id="m-title" placeholder="Movie title">
+    <button class="search" onclick="getMovies()">Search</button>
+  </div>
+
+  <div class="error" id="m-error"></div>
+  <div id="m-result"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
